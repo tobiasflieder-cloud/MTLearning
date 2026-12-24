@@ -35,6 +35,13 @@ Bis zum ersten `convert` verwendet die App die Beispieldaten aus `data/`. Danach
 Die Spalte „Laborwerte“ enthält einen Wert pro Zeile, z. B. `aPTT 48 s (25–37 s)`. Hat der Testname selbst eine
 Zahl, eindeutig mit Strichen trennen: `CA 19-9 | 40 U/ml | < 37 U/ml`.
 
+## Im Browser über GitHub Pages
+
+https://tobiasflieder-cloud.github.io/MTLearning/
+
+Die gebaute App liegt in `docs/`. Nach Änderungen an App oder Daten `npm run pages` ausführen, committen und `main`
+hochladen. `docs/` nie von Hand bearbeiten.
+
 ## Android
 
 Voraussetzung: Android Studio mit Android SDK 36.

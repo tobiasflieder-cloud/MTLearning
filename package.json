@@ -12,6 +12,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "convert": "tsx tools/convert.ts",
+    "pages": "npm run build && tsx tools/pages.ts",
     "android": "npm run build && cap sync android"
   },
   "dependencies": {

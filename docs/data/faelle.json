@@ -1,0 +1,17 @@
+[
+  {
+    "id": "FG-01",
+    "untergruppe": "Gerinnung",
+    "schwierigkeit": "schwer",
+    "status": "Entwurf",
+    "titel": "Verlängerte aPTT vor der OP",
+    "beschreibung": "Eine 34-jährige Patientin kommt zur präoperativen Gerinnungsdiagnostik. Sie hat keine Blutungsneigung, aber eine Fehlgeburt in der 14. SSW.",
+    "laborwerte": [
+      { "test": "aPTT", "wert": "48 s", "referenz": "25–37 s" },
+      { "test": "Quick", "wert": "98 %", "referenz": "70–120 %" },
+      { "test": "Thrombinzeit", "wert": "normal", "referenz": "" },
+      { "test": "Fibrinogen", "wert": "3,1 g/L", "referenz": "2–4 g/L" }
+    ],
+    "schritte": ["FG-01-1", "FG-01-2", "FG-01-3"]
+  }
+]
