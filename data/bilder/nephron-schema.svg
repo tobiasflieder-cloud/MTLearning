@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" role="img" aria-label="Schema eines Nephrons mit Rinde und Mark und sechs nummerierten Markierungen">
+<line x1="0" y1="200" x2="300" y2="200" stroke="#5A6B80" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="6" y="194" font-family="sans-serif" font-size="12" fill="#5A6B80">Rinde</text>
+<text x="6" y="216" font-family="sans-serif" font-size="12" fill="#5A6B80">Mark</text>
+<path d="M98 52 C100 32 105 18 110 4" stroke="#E24B4A" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M5 62 C40 56 68 52 84 55" stroke="#E24B4A" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M150 150 C165 175 200 165 196 150 M230 120 C255 135 265 175 258 195 M150 175 C140 190 175 196 190 186" stroke="#F09595" stroke-width="2" fill="none"/>
+<circle cx="95" cy="95" r="44" fill="none" stroke="#378ADD" stroke-width="3"/>
+<circle cx="95" cy="95" r="37" fill="none" stroke="#85B7EB" stroke-width="1.5" stroke-dasharray="3 3"/>
+<g fill="#F0997B" stroke="#D85A30" stroke-width="2">
+<circle cx="84" cy="80" r="10"/><circle cx="103" cy="78" r="10"/><circle cx="76" cy="99" r="10"/><circle cx="96" cy="98" r="10"/><circle cx="113" cy="96" r="9"/><circle cx="88" cy="115" r="9"/>
+</g>
+<path d="M125 127 C150 105 165 160 185 135 C205 110 215 150 212 182 L212 225" stroke="#1D9E75" stroke-width="12" fill="none" stroke-linecap="round"/>
+<path d="M125 127 C150 105 165 160 185 135 C205 110 215 150 212 182 L212 225" stroke="#9FE1CB" stroke-width="3" fill="none" stroke-dasharray="2 3"/>
+<path d="M212 225 L212 335 C212 362 244 362 244 335 L244 285" stroke="#1D9E75" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M244 285 L244 150" stroke="#5DCAA5" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M244 150 C255 115 215 75 162 60 C142 55 128 46 140 34 C155 18 210 20 240 30 C272 40 292 62 320 70" stroke="#5DCAA5" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M320 14 L320 392" stroke="#7F77DD" stroke-width="15" fill="none" stroke-linecap="round"/>
+<g stroke="#5A6B80" stroke-width="1.5">
+<line x1="40" y1="172" x2="86" y2="110"/><line x1="18" y1="128" x2="51" y2="100"/><line x1="140" y1="232" x2="182" y2="142"/><line x1="172" y1="372" x2="222" y2="358"/><line x1="290" y1="150" x2="232" y2="98"/><line x1="350" y1="262" x2="328" y2="262"/>
+</g>
+<g font-family="sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+<circle cx="40" cy="172" r="12" fill="#185FA5"/><text x="40" y="177" fill="#FFFFFF">1</text>
+<circle cx="18" cy="128" r="12" fill="#185FA5"/><text x="18" y="133" fill="#FFFFFF">2</text>
+<circle cx="140" cy="232" r="12" fill="#185FA5"/><text x="140" y="237" fill="#FFFFFF">3</text>
+<circle cx="172" cy="372" r="12" fill="#185FA5"/><text x="172" y="377" fill="#FFFFFF">4</text>
+<circle cx="290" cy="150" r="12" fill="#185FA5"/><text x="290" y="155" fill="#FFFFFF">5</text>
+<circle cx="350" cy="262" r="12" fill="#185FA5"/><text x="350" y="267" fill="#FFFFFF">6</text>
+</g>
+</svg>
