@@ -54,6 +54,7 @@ nav button { min-height: 48px; }
 .antwort-text { flex: 1; min-width: 0; overflow-wrap: break-word; hyphens: auto; }
 .antwort-label { font-size: 12px; font-weight: 600; flex: none; }
 .feedback { display: flex; flex-direction: column; gap: 10px; scroll-margin-bottom: 90px; }
+.xp-plus { white-space: nowrap; }
 .folge { width: 100%; justify-content: flex-start; text-align: left; font-weight: 400; }
 .folge > span:last-child { display: flex; flex-direction: column; gap: 2px; }
 .bildaufgabe { display: flex; flex-direction: column; gap: 12px; }

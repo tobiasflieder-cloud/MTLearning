@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { Anzeige, Gruppe, Knopf } from '../components/Bausteine';
 import { Rahmen } from '../components/Rahmen';
 import { useApp, type Rundenstart } from '../kontext';
@@ -19,10 +20,12 @@ export function Ergebnis({ runde, ergebnis, streakPlus }: { runde: Rundenstart; 
   const aufgestiegen = level > levelFuerXp(ergebnis.xpVorher);
   const upgrades = freieUpgrades(z);
   const streak = aktuellerStreak(z.streak, heute);
+  const fertig = useRef<HTMLButtonElement>(null);
+  useEffect(() => fertig.current?.focus({ preventScroll: true }), []);
   return (
     <Rahmen
       fenster="Auftrag abgeschlossen" status={['Befund freigegeben', `XP +${ergebnis.xp}`]} onSchliessen={() => gehe('start')}
-      fuss={<Knopf taste="Enter" onClick={() => gehe('start')}>Fertig</Knopf>}
+      fuss={<Knopf taste="Enter" ref={fertig} onClick={() => gehe('start')}>Fertig</Knopf>}
     >
       <h1 className="seitentitel">{retro ? 'Ergebnisbericht' : TITEL[runde.modus]}</h1>
       <Gruppe titel={retro ? TITEL[runde.modus] : undefined} className="ergebnis">

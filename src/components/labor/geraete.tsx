@@ -17,7 +17,7 @@ const g = (s: number) => GEHAEUSE[s - 1];
 const a = (s: number) => AKZENT[s - 1];
 
 const Analyzer: Grafik = ({ s }) => {
-  const b = 40 + s * 8;
+  const b = 40 + s * 7;
   const h = 26 + s * 6;
   return (
     <g stroke={RAND} strokeWidth="1.500">
@@ -74,9 +74,9 @@ const Mikroskop: Grafik = ({ s }) => {
       <path d="M6 -40 L9 -47" strokeWidth="4" />
       <rect x="-9" y="-16.500" width="9" height="1.500" fill="#E6A5B8" stroke="none" />
       {s >= 2 && <><circle cx="-5" cy="-7" r="2.500" fill="#FFE27A" stroke="none" /><path d="M-5 -9 V-12" stroke="#FFE27A" strokeWidth="2" /></>}
-      {s >= 3 && <><path d="M5 -38 L17 -44" strokeWidth="4" /><rect x="-3" y="-60" width="12" height="9" rx="2" fill="#26364D" stroke="none" /><circle cx="3" cy="-55.500" r="2.500" fill="#7FB2E5" stroke="none" /></>}
-      {s >= 4 && <><path d="M17 -23 H27" strokeWidth="8" /><path d="M-5 -14 L-10 -4 H0 Z" fill="#4BE08A" stroke="none" opacity=".8" /></>}
-      {s >= 5 && <><rect x="-44" y="-42" width="27" height="20" rx="2" fill="#0F2036" stroke="#F0B429" strokeWidth="2" /><circle cx="-34" cy="-33" r="4" fill="#E6A5B8" stroke="none" /><circle cx="-26" cy="-29" r="3" fill="#B79BE8" stroke="none" /><path d="M-30 -21 V-3 M-37 -2 H-24" stroke={DUNKEL} strokeWidth="3" /></>}
+      {s >= 3 && <><path d="M5 -38 L17 -44" strokeWidth="4" /><rect x="3" y="-55" width="13" height="9" rx="2" fill="#26364D" stroke="none" /><circle cx="9.500" cy="-50.500" r="2.500" fill="#7FB2E5" stroke="none" /></>}
+      {s >= 4 && <><path d="M16 -23 H20" strokeWidth="8" /><path d="M-5 -14 L-10 -4 H0 Z" fill="#4BE08A" stroke="none" opacity=".8" /></>}
+      {s >= 5 && <><rect x="-35" y="-42" width="19" height="17" rx="2" fill="#0F2036" stroke="#F0B429" strokeWidth="2" /><circle cx="-28.500" cy="-35" r="3.500" fill="#E6A5B8" stroke="none" /><circle cx="-22" cy="-31" r="2.500" fill="#B79BE8" stroke="none" /><path d="M-25.500 -24 V-3 M-30 -2 H-21" stroke={DUNKEL} strokeWidth="3" /></>}
     </g>
   );
 };
