@@ -1,0 +1,96 @@
+/* Aufbau und Abstände für beide Designs. Farben und Formen kommen aus modern.css und retro.css. */
+*, *::before, *::after { box-sizing: border-box; }
+:root {
+  --oben: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --unten: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+  color-scheme: light;
+}
+html { -webkit-text-size-adjust: 100%; background: var(--grund); }
+body { margin: 0; background: var(--grund); color: var(--text); font-family: var(--schrift); font-size: 15px; line-height: 1.5; }
+h1, h2, p, dl, dd, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 3px solid var(--fokus); outline-offset: 2px; }
+h1:focus { outline: none; }
+.symbol { flex: none; }
+.nur-vorlesen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.ladefehler { padding: 40px 20px; text-align: center; }
+
+.rahmen { max-width: 560px; margin: 0 auto; min-height: 100dvh; display: flex; flex-direction: column; }
+main { flex: 1; display: flex; flex-direction: column; gap: 14px; }
+.fuss { position: sticky; bottom: 0; z-index: 2; }
+.fuss .knopf { width: 100%; }
+nav { position: sticky; bottom: 0; z-index: 2; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+nav button { min-height: 48px; }
+
+.zeile { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.gedaempft { color: var(--gedaempft); font-size: 13px; }
+.gruppe-inhalt { display: flex; flex-direction: column; gap: 10px; }
+.knopf { min-height: 48px; padding: 10px 20px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-weight: 600; text-align: center; }
+.gruppe .knopf { align-self: flex-start; }
+.knopfreihe { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.textknopf { background: none; border: 0; min-height: 44px; padding: 0; color: var(--link); font-weight: 600; font-size: 14px; }
+.start-kopf { display: flex; justify-content: space-between; align-items: center; }
+.kacheln { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.fachliste li { display: flex; flex-direction: column; gap: 6px; }
+.tabelle { width: 100%; border-collapse: collapse; font-size: 14px; }
+.tabelle th { text-align: left; font-weight: 600; }
+.tabelle .rechts { text-align: right; }
+.bloecke { display: flex; flex-direction: column; gap: 10px; }
+.bloecke li { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.bloecke li > div { display: flex; flex-direction: column; min-width: 0; overflow-wrap: anywhere; }
+.bloecke .knopf { flex: none; align-self: center; padding: 8px 16px; }
+.nachweise li, .linkliste { display: flex; flex-direction: column; }
+
+.runde-kopf { display: flex; align-items: center; gap: 12px; }
+.schritte { flex: 1; display: grid; gap: 6px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.fragetext { overflow-wrap: break-word; }
+.hinweis p { overflow-wrap: break-word; }
+.antworten { display: flex; flex-direction: column; gap: 10px; }
+.antwort { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 52px; text-align: left; }
+.antwort-text { flex: 1; min-width: 0; overflow-wrap: break-word; hyphens: auto; }
+.antwort-label { font-size: 12px; font-weight: 600; flex: none; }
+.feedback { display: flex; flex-direction: column; gap: 10px; scroll-margin-bottom: 90px; }
+.folge { width: 100%; justify-content: flex-start; text-align: left; font-weight: 400; }
+.folge > span:last-child { display: flex; flex-direction: column; gap: 2px; }
+.bildaufgabe { display: flex; flex-direction: column; gap: 12px; }
+.bildaufgabe img { width: 100%; max-height: 62vh; object-fit: contain; background: #fff; }
+.bildfeld { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 4px 8px; align-items: center; scroll-margin-top: 16px; }
+.bildfeld input { width: 100%; min-height: 48px; font-size: 16px; padding: 8px 12px; scroll-margin: 60px 0 100px; }
+.bildfeld p { grid-column: 2; display: flex; gap: 6px; align-items: flex-start; font-size: 14px; font-weight: 600; }
+.bildfeld p .symbol { margin-top: 3px; }
+.nummer { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; font-weight: 600; font-size: 14px; }
+.fallkopf summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; gap: 8px; }
+.fallkopf summary::after { content: '▾'; margin-left: auto; }
+.fallkopf[open] summary::after { content: '▴'; }
+.fallkopf .tabelle { margin-top: 10px; }
+
+.ergebnis { text-align: center; }
+.werte { display: flex; flex-direction: column; gap: 8px; }
+.werte div { display: flex; justify-content: space-between; gap: 12px; }
+.werte dd { font-weight: 600; text-align: right; }
+.themenwahl { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.themenwahl label { display: flex; align-items: center; gap: 10px; min-height: 56px; cursor: pointer; }
+.themenwahl label > span { display: flex; flex-direction: column; line-height: 1.3; }
+.themenwahl input { width: 20px; height: 20px; margin: 0; accent-color: var(--fokus); flex: none; }
+.linkliste button { background: none; border: 0; min-height: 44px; text-align: left; color: var(--link); font-weight: 600; padding: 0; }
+.version { background: none; border: 0; min-height: 44px; color: var(--gedaempft); font-size: 13px; align-self: center; }
+[role='status']:empty { display: none; }
+.anzeige { min-height: 50px; display: flex; align-items: center; justify-content: center; font-size: 12px; }
+
+.raum { position: relative; overflow: hidden; line-height: 0; }
+.raum svg, .raum canvas { width: 100%; height: auto; display: block; }
+.raum-quelle { position: absolute; visibility: hidden; }
+.raum canvas { image-rendering: pixelated; }
+.raum-platz { position: absolute; background: none; border: 2px solid transparent; padding: 0; }
+.stufen { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px; }
+
+.dialog-grund { position: fixed; inset: 0; z-index: 10; background: rgb(10 20 35 / 0.55); display: grid; place-items: center; padding: 20px; }
+.dialog { width: 100%; max-width: 400px; display: flex; flex-direction: column; gap: 14px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .balken div { transition: width 0.4s; }
+}
